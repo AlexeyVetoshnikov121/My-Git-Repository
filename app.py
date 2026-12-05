@@ -1,1 +1,1 @@
-print("Hello Git Some Details install....")
+print("ome Details install....")
